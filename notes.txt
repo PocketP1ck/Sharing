@@ -1,0 +1,45 @@
+1. Provide a high-level description (ie, using minimal amount of technical jargon) of each problem
+in no more than 100 words.
+
+Problem 1 (Quadratic Equation): Calculates the roots of a quadratic equation
+
+Problem 2 (Wind Chill): using the National Weather Service formula calculates effective temperature
+
+Problem 3 (Day of the Week): Determines the day of the week for a given date
+
+Problem 4 (Six-sided Die): simulates rolling a die and prints pattern of the number
+
+Problem 5 (Playing Card): randomly selects a card from a standart deck
+
+Problem 6 (Dragon Curve): Generates sequence
+
+Problem 7 (Greatest Common Divisor): finds GCD
+
+Problem 8 (Root Finding): finds root
+
+Problem 9 (Sum of Powers): calculates the sum of powers
+
+Problem 10 (Factorial Function): computes n!
+
+Problem 11 (Fibonacci Function): finds specific number in fib seq
+
+Problem 12 (Primality Test): checks if number is a prime
+
+Problem 13 (Counting Primes): counts how many primes up until the number n
+
+Problem 14 (Perfect Numbers): prints all numbers that re the sum of their divisors
+
+Problem 15 (Ramanujan Numbers): finds numbers that can be expressed as the sum of two cubes 
+
+2. Did you receive help from anyone? List their names, status (classmate, course staff, other), and
+the nature of help received.
+
+Name                   Status           Help Received
+----                   ------           -------------
+
+...                    ...              ...
+
+3. List any other comments here. Feel free to provide any feedback on how much you learned from
+doing the assignment, and whether you enjoyed doing it.
+
+...
